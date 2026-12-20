@@ -1,0 +1,28 @@
+# Secrets — never commit (copy .env.example to .env.local instead)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vercel link (account/project IDs) — recreate with `npx vercel link`
+.vercel
+
+# Dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
