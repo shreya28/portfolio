@@ -89,8 +89,6 @@ export function Guide() {
     setStage(onStage);
     targetRef.current = target;
     setProxy(key === "proxy");
-    // Lets the hero show its own Mochi whenever the guide isn't standing in it.
-    document.documentElement.dataset.mochiAt = key;
 
     if (!readyRef.current || reduce) {
       x.jump(target.x);
@@ -99,6 +97,8 @@ export function Guide() {
       travelKey.current = key;
       readyRef.current = true;
       setReady(true);
+      // Lets the hero show its own Mochi whenever the guide isn't standing in it.
+      document.documentElement.dataset.mochiAt = key;
       return;
     }
     size.set(s);
@@ -109,6 +109,9 @@ export function Guide() {
       const dx = target.x - x.get();
       if (Math.abs(dx) > 4) setFacing(dx > 0 ? 1 : -1);
     }
+    // While she is still walking over, the hero keeps its own Mochi so the circle is
+    // never empty; onMotion records where she is once she arrives.
+    document.documentElement.dataset.mochiAt = travelingRef.current ? "walking" : key;
     if (travelingRef.current) {
       x.set(target.x);
       y.set(target.y);
@@ -128,6 +131,8 @@ export function Guide() {
       travelingRef.current = false;
       setTraveling(false);
       setFacing(-1);
+      // Arrived: only now may the hero hide its own Mochi.
+      if (document.documentElement.dataset.mochiAt !== "hidden") document.documentElement.dataset.mochiAt = travelKey.current;
     }
   };
   useMotionValueEvent(x, "change", onMotion);
