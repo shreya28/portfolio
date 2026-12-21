@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { achievements, certifications, experience, leadership, moreProjects, projects, site } from "@/content/site";
+import { achievements, experience, leadership, moreProjects, projects, site } from "@/content/site";
 import { achievementExtras } from "@/content/pastel";
 import { Nav } from "@/components/pastel/Nav";
 import { Hero, type FloatingIcon } from "@/components/pastel/Hero";
@@ -90,7 +90,7 @@ export default function PastelPage() {
           <div className="mx-auto max-w-[1180px] px-5 sm:px-8">
             <Heading
               id="achievements"
-              kicker="Achievements & certifications"
+              kicker="Achievements & leadership"
               title={
                 <>
                   Collecting milestones <span className="font-serif font-semibold italic text-violet">like they&apos;re Pokémon.</span>
@@ -99,7 +99,7 @@ export default function PastelPage() {
               intro="Tap a card to flip it. Mochi throws confetti. She can't help it."
               starColor="#FFD84D"
             />
-            <Credentials certifications={certifications} leadership={leadership} />
+            <Credentials leadership={leadership} />
             <div className="mt-14">
               <Collectibles items={achievements} extras={achievementExtras} />
             </div>

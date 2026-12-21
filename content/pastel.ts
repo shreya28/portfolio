@@ -159,7 +159,7 @@ export const guideLines: Record<string, MochiLine[]> = {
     { text: "Fun fact: she learns new tools faster than I learn new tricks. And I'm very talented.", mood: "excited" },
   ],
   achievements: [
-    { text: "Certificates from AWS, Google and more. Flip a card. I dare you. I double-dog-bunny dare you.", mood: "excited" },
+    { text: "Hackathons, awards and leadership roles. Flip a card. I dare you. I double-dog-bunny dare you.", mood: "excited" },
     { text: "The trophy shelf! I polished these myself. With my ears.", mood: "happy" },
   ],
   contact: [

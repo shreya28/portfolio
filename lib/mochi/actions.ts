@@ -112,7 +112,7 @@ export const ACTION_TOOLS = [
     type: "function",
     function: {
       name: "scroll_to_section",
-      description: "Scroll the visitor's page to a section of Shreya's portfolio.",
+      description: "Scroll the visitor's page to a section of Shreya's portfolio. Certifications are listed in About; Achievements has hackathons, awards and leadership.",
       parameters: {
         type: "object",
         properties: { section: { type: "string", enum: [...SECTIONS] } },
@@ -195,8 +195,8 @@ export function offlineActions(question: string): MochiAction[] {
       [/intern|experience|work/, "experience"],
       [/research|urop|paper/, "research"],
       [/skill|stack|tech/, "skills"],
-      [/achiev|award|hackathon|certif/, "achievements"],
-      [/about|cgpa|education/, "about"],
+      [/achiev|award|hackathon/, "achievements"],
+      [/about|cgpa|education|certif/, "about"],
       [/contact/, "contact"],
     ];
     const hit = map.find(([re]) => re.test(q));
