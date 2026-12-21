@@ -99,8 +99,10 @@ export default function PastelPage() {
               intro="Tap a card to flip it. Mochi throws confetti. She can't help it."
               starColor="#FFD84D"
             />
-            <Collectibles items={achievements} extras={achievementExtras} />
             <Credentials certifications={certifications} leadership={leadership} />
+            <div className="mt-14">
+              <Collectibles items={achievements} extras={achievementExtras} />
+            </div>
           </div>
         </section>
 

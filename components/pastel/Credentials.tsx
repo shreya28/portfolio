@@ -1,10 +1,10 @@
 import { Award, ExternalLink, Users } from "lucide-react";
 import type { Activity, Certification } from "@/content/site";
 
-/** Certifications and leadership, as two journal-style lists under the collectible cards. */
+/** Certifications and leadership, as two journal-style lists above the collectible cards. */
 export function Credentials({ certifications, leadership }: { certifications: Certification[]; leadership: Activity[] }) {
   return (
-    <div className="mt-14 grid gap-6 lg:grid-cols-2">
+    <div className="grid gap-6 lg:grid-cols-2">
       <div className="rounded-[28px] border-2 border-ink bg-white p-6 shadow-[5px_5px_0_var(--ink)] md:p-7">
         <h3 className="flex items-center gap-2 font-display text-2xl font-bold">
           <Award className="size-6 text-violet" aria-hidden /> Certifications

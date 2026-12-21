@@ -427,13 +427,15 @@ export const achievements: Achievement[] = [
 export type Certification = { name: string; issuer: string; date: string; href?: string };
 
 export const certifications: Certification[] = [
-  { name: "Basics of Operating System", issuer: "Udemy", date: "Dec 2026", href: "https://ude.my/UC-c092bc8d-484d-42f7-90d4-bc0bc0d51454" },
+  // AWS first, then the rest newest first.
   {
     name: "AWS Academy Graduate — Generative AI Foundations",
     issuer: "Amazon Web Services",
     date: "Nov 2026",
     href: "https://www.credly.com/badges/bcd2d17b-a087-4e5d-96d9-11e0e86b7775",
   },
+  { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", date: "Currently pursuing" },
+  { name: "Basics of Operating System", issuer: "Udemy", date: "Dec 2026", href: "https://ude.my/UC-c092bc8d-484d-42f7-90d4-bc0bc0d51454" },
   {
     name: "Gemini Agent Ready (GEAR) badge",
     issuer: "Google Developers",
@@ -450,7 +452,6 @@ export const certifications: Certification[] = [
   { name: "Databases & SQL Master Series", issuer: "SQL vs NoSQL, queries, joins, advanced objects, optimisation", date: "Sep 2026" },
   { name: "How Hackers Break Web Applications; Security Beyond the Frontend series", issuer: "Web security", date: "2026" },
   { name: "Introduction to Front-End Development — HTML and CSS", issuer: "Coursera", date: "Jul 2026" },
-  { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", date: "Currently pursuing" },
 ];
 
 export type Activity = { role: string; organization: string; period?: string; detail?: string };
