@@ -1,14 +1,16 @@
 import {
+  Award,
   Brain,
   CircleCheck,
   CircleDashed,
   Compass,
+  ExternalLink,
   GraduationCap,
   Microscope,
   Rocket,
   type LucideIcon,
 } from "lucide-react";
-import { about, education, experience, leadership, projects, research, site } from "@/content/site";
+import { about, certifications, education, experience, leadership, projects, research, site } from "@/content/site";
 import { pastelSkills, skillBlurbs } from "@/content/pastel";
 import { Reveal } from "@/components/ui/Reveal";
 import { Heading } from "./Heading";
@@ -36,8 +38,9 @@ export function About() {
         />
 
         <div className="grid gap-8 lg:grid-cols-12">
+          <div className="flex flex-col gap-8 lg:col-span-5">
           {/* Profile card */}
-          <Reveal className="relative lg:col-span-5">
+          <Reveal className="relative">
             <div className="paper relative rounded-[30px] border-2 border-ink p-7 shadow-[6px_6px_0_var(--ink)] md:p-8">
               <span className="tape -top-3 left-10 -rotate-6" aria-hidden />
               <span className="tape -top-3 right-10 rotate-6" aria-hidden />
@@ -75,6 +78,39 @@ export function About() {
               <Star className="decor twinkle absolute -right-3 top-24 size-7" color="#B79DFF" />
             </div>
           </Reveal>
+
+          {/* Certifications, early on the page so recruiters see them without hunting. */}
+          <Reveal>
+            <div className="rounded-[24px] border-2 border-ink bg-white p-6 text-ink-soft shadow-[4px_4px_0_var(--ink)]">
+              <p className="mb-3 flex items-center gap-2 text-[13px] font-bold uppercase tracking-[0.12em] text-ink">
+                <span className="grid size-8 place-items-center rounded-full border-[1.5px] border-ink bg-lavender">
+                  <Award className="size-4" />
+                </span>
+                Certifications
+              </p>
+              <ul className="divide-y divide-ink/10">
+                {certifications.map((c) => (
+                  <li key={c.name} className="flex items-start justify-between gap-3 py-2.5">
+                    <div className="min-w-0">
+                      <p className="text-[14.5px] font-semibold leading-snug text-ink">
+                        {c.href ? (
+                          <a href={c.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-1 hover:text-violet">
+                            {c.name}
+                            <ExternalLink className="mt-1 size-3.5 shrink-0" aria-label="(opens credential)" />
+                          </a>
+                        ) : (
+                          c.name
+                        )}
+                      </p>
+                      <p className="mt-0.5 text-[12.5px]">{c.issuer}</p>
+                    </div>
+                    <span className="shrink-0 rounded-full bg-lavender px-2.5 py-1 text-[11px] font-bold text-ink">{c.date}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </Reveal>
+          </div>
 
           {/* Journal notes */}
           <div className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
