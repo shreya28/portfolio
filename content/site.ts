@@ -428,13 +428,13 @@ export type Certification = { name: string; issuer: string; date: string; href?:
 
 export const certifications: Certification[] = [
   // AWS first, then the rest newest first.
+  { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", date: "Dec 2026" },
   {
     name: "AWS Academy Graduate — Generative AI Foundations",
     issuer: "Amazon Web Services",
     date: "Nov 2026",
     href: "https://www.credly.com/badges/bcd2d17b-a087-4e5d-96d9-11e0e86b7775",
   },
-  { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", date: "Currently pursuing" },
   { name: "Basics of Operating System", issuer: "Udemy", date: "Dec 2026", href: "https://ude.my/UC-c092bc8d-484d-42f7-90d4-bc0bc0d51454" },
   {
     name: "Gemini Agent Ready (GEAR) badge",
