@@ -12,8 +12,16 @@ import { Cloud, Flower, HeartDoodle, Star } from "./Decor";
 import { useMochi } from "./MochiContext";
 import { openResume } from "./ResumeViewer";
 
+const helloSubject = encodeURIComponent("Hello from your portfolio");
+const helloOptions = [
+  { label: "Gmail", href: `https://mail.google.com/mail/?view=cm&fs=1&to=${site.email}&su=${helloSubject}`, external: true },
+  { label: "Outlook", href: `https://outlook.office.com/mail/deeplink/compose?to=${site.email}&subject=${helloSubject}`, external: true },
+  { label: "Email app", href: `mailto:${site.email}?subject=${helloSubject}`, external: false },
+];
+
 export function Contact({ resume }: { resume: string | null }) {
   const [copied, setCopied] = useState(false);
+  const [helloOpen, setHelloOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const { react } = useMochi();
   useEffect(() => () => clearTimeout(timer.current), []);
@@ -49,12 +57,15 @@ export function Contact({ resume }: { resume: string | null }) {
               <p className="mt-5 max-w-[44ch] text-lg text-ink">{pastel.contactIntro}</p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                <a
-                  href={`mailto:${site.email}`}
+                <button
+                  type="button"
+                  onClick={() => setHelloOpen((v) => !v)}
+                  aria-expanded={helloOpen}
+                  aria-controls="say-hello-options"
                   className="btn-bounce inline-flex h-14 items-center justify-center gap-2 rounded-full border-2 border-ink bg-ink px-7 font-display text-[16px] font-semibold uppercase tracking-wide text-cream shadow-[4px_4px_0_var(--hot)]"
                 >
                   <Mail className="size-4" /> Say hello
-                </a>
+                </button>
                 <a
                   href={site.linkedin}
                   target="_blank"
@@ -64,6 +75,30 @@ export function Contact({ resume }: { resume: string | null }) {
                   <LinkedinIcon className="size-4" /> Connect on LinkedIn
                 </a>
               </div>
+
+              {/* mailto: alone does nothing for people who use webmail, so offer the common choices. */}
+              {helloOpen && (
+                <div id="say-hello-options" className="mt-4 rounded-[22px] border-2 border-ink bg-white p-3 shadow-[4px_4px_0_var(--ink)]">
+                  <p className="px-1 pb-2 text-[13px] font-semibold text-ink-soft">Write to {site.email} using…</p>
+                  <div className="flex flex-wrap gap-2">
+                    {helloOptions.map((o) => (
+                      <a
+                        key={o.label}
+                        href={o.href}
+                        {...(o.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                        className="btn-bounce inline-flex h-10 items-center gap-1.5 rounded-full border-2 border-ink bg-cream px-4 text-sm font-semibold"
+                      >
+                        {o.label}
+                        {o.external && <ArrowUpRight className="size-3.5" aria-hidden />}
+                      </a>
+                    ))}
+                    <button type="button" onClick={copy} className="btn-bounce inline-flex h-10 items-center gap-1.5 rounded-full border-2 border-ink bg-lemon px-4 text-sm font-semibold">
+                      {copied ? <Check className="size-4 text-[#2F8257]" /> : <Copy className="size-4" />}
+                      {copied ? "Copied!" : "Copy address"}
+                    </button>
+                  </div>
+                </div>
+              )}
 
               <ul className="mt-5 flex flex-wrap gap-2.5">
                 <li>
