@@ -126,7 +126,7 @@ export const experience: Experience[] = [
   },
   {
     organization: "Accemberg Technologies",
-    role: "Software Engineer Intern",
+    role: "Software Developer Intern",
     period: "Oct 2026 — Nov 2026",
     type: "Hybrid · Chennai",
     contributions: [
