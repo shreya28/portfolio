@@ -38,10 +38,10 @@ export function offlineAnswer(question: string): string {
   if (has(q, "research", "urop", "paper", "sumo", "reinforcement"))
     return `Her research is **${research.title}: ${research.subtitle}** (${research.program}, supervised by ${research.supervisor}).\n\n${research.problem}\n\nPipeline: ${research.pipeline.join(" → ")}.\n\nStatus: ${research.status}. No results are published yet, so I'm keeping my lips zipped on numbers.`;
   const cgpaQ = has(q, "cgpa", "gpa", "grade", "college", "university", "education", "srm", "degree", "study");
-  const workQ = has(q, "intern", "experience", "work", "job", "role", "company", "accemberg", "studai", "genospark", "neuramorphix");
+  const workQ = has(q, "intern", "experience", "work", "job", "role", "company", "accemberg", "studai", "genospark", "neuramorphix", "talencia", "rad technologies", "eduskills");
   if (cgpaQ && workQ)
     return `First, the headline: a **${education.cgpa}/${education.cgpaScale} CGPA** in ${education.degree} at ${education.institutionShort}.\n\nAnd the roles:\n\n${internships()}`;
-  if (has(q, "intern", "experience", "work", "job", "role", "company", "accemberg", "studai", "genospark", "neuramorphix"))
+  if (has(q, "intern", "experience", "work", "job", "role", "company", "accemberg", "studai", "genospark", "neuramorphix", "talencia", "rad technologies", "eduskills"))
     return `She's packed a lot in already:\n\n${internships()}\n\nScroll to Experience for what she built at each one.`;
   if (has(q, "cgpa", "gpa", "grade", "college", "university", "education", "srm", "degree", "study"))
     return `${education.degree} at ${education.institution}, graduating in ${education.graduation}, with a latest CGPA of **${education.cgpa}/${education.cgpaScale}**. Yes, really. I checked twice.`;

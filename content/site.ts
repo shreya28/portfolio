@@ -106,12 +106,45 @@ export const experience: Experience[] = [
   {
     organization: "Google Gemini AI Trials",
     role: "Google Gemini AI Campus Ambassador Intern",
-    period: "Oct 2026 — Present",
+    period: "Nov 2026 — Dec 2026",
     contributions: [
       "Selected as a campus ambassador to explore Gemini's capabilities, AI-powered tools and practical applications.",
-      "Support hands-on generative AI learning, technical workshops and campus engagement around Google's AI ecosystem.",
+      "Supported hands-on generative AI learning, technical workshops and campus engagement around Google's AI ecosystem.",
     ],
     technologies: ["Gemini", "Generative AI", "Workshops"],
+  },
+  {
+    organization: "TalenciaGlobal",
+    role: "Agentic AI and Data Engineering Intern",
+    period: "Dec 2026 — Mar 2027",
+    contributions: [
+      "Developed Talentra, an AI recruitment platform with role-specific dashboards, REST APIs and PostgreSQL schemas.",
+      "Implemented resume parsing, skill extraction, explainable job matching and document Q&A with citations.",
+      "Secured access with OpenID Connect and role-based permissions, with automated tests and quality checks.",
+    ],
+    technologies: ["Next.js", "React", "TypeScript", "FastAPI", "PostgreSQL", "LangGraph", "RAG", "Docker"],
+  },
+  {
+    organization: "RAD Technologies",
+    role: "Software Developer Intern",
+    period: "Dec 2026 — Mar 2027",
+    type: "Remote",
+    contributions: [
+      "Developed NEURON, an AI-assisted NEET preparation platform with question banks, adaptive practice, mock exams and analytics.",
+      "Built REST APIs and document-processing workflows that turn study material into AI summaries and flashcards.",
+      "Added authentication, role-based access and automated tests.",
+    ],
+    technologies: ["Next.js", "React", "TypeScript", "Python", "FastAPI", "PostgreSQL", "Docker"],
+  },
+  {
+    organization: "EduSkills",
+    role: "AWS Data Engineering Intern",
+    period: "Nov 2026 — Jan 2027",
+    contributions: [
+      "Explored AWS data services (S3, Glue, Athena, Redshift, Kinesis), ETL pipelines and big data tools.",
+      "Studied analytics and machine learning services, workflow automation with Step Functions, and CI/CD concepts.",
+    ],
+    technologies: ["AWS", "ETL", "S3", "Glue", "Athena", "Redshift"],
   },
   {
     organization: "Genospark",
@@ -127,7 +160,7 @@ export const experience: Experience[] = [
   {
     organization: "Accemberg Technologies",
     role: "Software Developer Intern",
-    period: "Oct 2026 — Nov 2026",
+    period: "Oct 2026 — Dec 2026",
     type: "Hybrid · Chennai",
     contributions: [
       "Worked on full-stack development with React and Node.js, rapid MVP deployment and custom enterprise platforms, reporting to the Director and CTO.",
@@ -139,7 +172,7 @@ export const experience: Experience[] = [
   {
     organization: "NeuraMorphix Technologies",
     role: "Founding Team Member (AI/ML)",
-    period: "Nov 2026",
+    period: "Nov 2026 — Jan 2027",
     type: "On-site · Chennai",
     contributions: [
       "Helped build and test AI/ML models for a privacy-first, non-diagnostic health AI platform that matches biological profiles.",
@@ -163,7 +196,7 @@ export const experience: Experience[] = [
   {
     organization: "AI & ML in Electronic Cooling",
     role: "Summer Intern",
-    period: "2026",
+    period: "Jun 2026 — Jul 2026",
     contributions: ["AI/ML-focused summer capstone programme on electronic cooling."],
     technologies: ["Machine Learning"],
   },
