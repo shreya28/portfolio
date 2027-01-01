@@ -457,6 +457,7 @@ export const certifications: Certification[] = [
     date: "Nov 2026",
     href: "https://www.credly.com/badges/bcd2d17b-a087-4e5d-96d9-11e0e86b7775",
   },
+  { name: "Basics of Computer Architecture for Beginners", issuer: "Udemy", date: "Dec 2026", href: "https://ude.my/UC-1c643063-e29d-4b4d-a93f-e2589cf34c61" },
   { name: "Basics of Operating System", issuer: "Udemy", date: "Dec 2026", href: "https://ude.my/UC-c092bc8d-484d-42f7-90d4-bc0bc0d51454" },
   {
     name: "Gemini Agent Ready (GEAR) badge",
