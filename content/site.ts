@@ -183,7 +183,7 @@ export const experience: Experience[] = [
   {
     organization: "BSERC",
     role: "Def-Space AI Tech Intern (Generative AI)",
-    period: "2026",
+    period: "Oct 2026 — Nov 2026",
     type: "New Delhi",
     contributions: [
       "Built three zero-dependency, single-file web tools in vanilla JavaScript, covering CSS Grid/Flexbox, dark mode, SVG/SMIL animation and Canvas.",

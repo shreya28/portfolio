@@ -342,7 +342,7 @@ export const certifications: { name: string; issuer?: string; year?: string }[] 
   { name: "AWS Academy Graduate — Data Engineering", issuer: "Amazon Web Services", year: "Dec 2026" },
   { name: "AWS Academy Graduate — Cloud Foundations", issuer: "Amazon Web Services", year: "Dec 2026" },
   { name: "Basics of Computer Architecture for Beginners", issuer: "Udemy", year: "Dec 2026" },
-  { name: "Advanced Generative AI Internship", issuer: "BSERC, New Delhi", year: "2026" },
+  { name: "Advanced Generative AI Internship", issuer: "BSERC, New Delhi", year: "Oct – Nov 2026" },
   { name: "Google Student Ambassador — Gemini AI Trials", issuer: "Communique Marketing Solutions", year: "2026" },
   { name: "AI & ML in Electronic Cooling", issuer: "Summer internship programme", year: "2026" },
   { name: "Fundamentals of Docker & Kubernetes · The FDE Playbook", issuer: "Scaler Masterclasses", year: "Oct 2026" },
