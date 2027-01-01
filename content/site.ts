@@ -181,7 +181,7 @@ export const experience: Experience[] = [
   },
 ];
 
-export type ProjectVisual = "bondly" | "career" | "route" | "session" | "zolra" | "twin" | "diet";
+export type ProjectVisual = "bondly" | "market" | "route" | "session" | "zolra" | "twin" | "diet";
 
 export type Project = {
   id: string;
@@ -236,22 +236,21 @@ export const projects: Project[] = [
     live: "https://zolra.ai",
   },
   {
-    id: "careerflow",
-    name: "CareerFlow AI",
-    category: "Full Stack / Generative AI / SaaS",
-    description: "An AI-powered career platform designed to improve resume analysis and career preparation.",
+    id: "marketmind",
+    name: "MarketMind",
+    category: "Full Stack / Geospatial / AI",
+    description: "A market research and feasibility platform that maps businesses across Tamil Nadu.",
     approach:
-      "Next.js API routes with Prisma and PostgreSQL behind a single dashboard; resume analysis runs on the Gemini API; authentication with Better Auth; deployed on Vercel.",
+      "A React and Next.js dashboard on a FastAPI back end, with PostgreSQL, PostGIS and pgvector; every figure is labelled with where it came from.",
     accent: "#8FB0FF",
-    visual: "career",
-    stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "REST APIs", "Authentication", "Gemini API"],
+    visual: "market",
+    stack: ["Next.js", "React", "TypeScript", "FastAPI", "PostgreSQL", "PostGIS", "LangGraph", "Docker"],
     features: [
-      "Track internship and job applications and interviews, with activity analytics.",
-      "AI resume analyser that scores resumes, checks ATS compatibility and suggests fixes.",
-      "Career roadmap module for goals, skills and milestones.",
+      "Search, filter and map 46,290 OpenStreetMap businesses, with clusters, coverage gaps and site comparison.",
+      "Feasibility model with three scenarios, break-even and payback, calculated by code and never by a language model.",
+      "Document Q&A with cited answers, and reports exported to PDF, Excel and CSV.",
     ],
-    live: "https://careerflow-ai-alpha.vercel.app",
-    github: "https://github.com/shreya28/careerflow-ai",
+    github: "https://github.com/shreya28/marketmind",
   },
   {
     id: "bondly",

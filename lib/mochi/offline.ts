@@ -56,7 +56,7 @@ export function offlineAnswer(question: string): string {
   if (has(q, "project", "built", "build", "best", "portfolio"))
     return `Her featured builds:\n\n${projects.map((x) => `- **${x.name}** — ${projectOverrides[x.id]?.description ?? x.description}`).join("\n")}\n\nAsk me about any one by name.`;
   if (has(q, "why", "team", "consider", "software engineer", "interested", "open", "available"))
-    return `She's ${site.availability.toLowerCase()}. The short pitch: a **${education.cgpa}/10 CGPA** at SRMIST, ${experience.length} roles across AI/ML, full-stack and research, a live product (CareerFlow AI), and an RL research project headed for an IEEE journal. For role specifics, email ${site.email}.`;
+    return `She's ${site.availability.toLowerCase()}. The short pitch: a **${education.cgpa}/10 CGPA** at SRMIST, ${experience.length} roles across AI/ML, full-stack and research, a full-stack market research platform (MarketMind), and an RL research project headed for an IEEE journal. For role specifics, email ${site.email}.`;
   if (has(q, "who", "shreya", "about", "yourself", "introduce"))
     return `${site.intro}\n\nShe's a ${education.degree} student at ${education.institution} with a **${education.cgpa}/10 CGPA**, and has already worked across AI/ML, full-stack and research roles.`;
   if (has(q, "mochi", "you ", "bunny", "who are you"))

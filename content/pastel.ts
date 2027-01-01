@@ -269,7 +269,7 @@ export const pastelNav = [
 /** Pastel identity per project (by id from content/site.ts). */
 export const projectTints: Record<string, { bg: string; ink: string; label: string }> = {
   smartroute: { bg: "#BDE6FF", ink: "#2C6494", label: "Research · Featured" },
-  careerflow: { bg: "#DCCBFF", ink: "#5E43A8", label: "Live product" },
+  marketmind: { bg: "#DCCBFF", ink: "#5E43A8", label: "Full-stack · Maps" },
   bondly: { bg: "#FFB8D2", ink: "#A43868", label: "Android" },
   industrialtwin: { bg: "#FFF0A8", ink: "#86640A", label: "Industrial AI" },
   "diet-planner": { bg: "#BCEFD9", ink: "#24734D", label: "Full-stack" },
@@ -283,7 +283,7 @@ export const projectOverrides: Record<string, { description?: string }> = {
   smartroute: {
     description: "Reinforcement learning and generative path optimisation for autonomous navigation systems.",
   },
-  careerflow: {
-    description: "An AI-powered career platform with intelligent resume analysis and recommendations.",
+  marketmind: {
+    description: "A market research platform that maps businesses across Tamil Nadu and tests whether a new site makes sense.",
   },
 };

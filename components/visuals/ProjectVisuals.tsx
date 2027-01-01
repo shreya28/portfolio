@@ -342,74 +342,59 @@ function Diet() {
   );
 }
 
-/* ——— CareerFlow AI: an application pipeline beside a resume score ——— */
-function Career() {
-  const cols = [
-    { x: 40, label: "APPLIED", cards: 4 },
-    { x: 172, label: "INTERVIEW", cards: 3 },
-    { x: 304, label: "OFFER", cards: 1 },
+/* ——— MarketMind: a business map with clusters and a gap, beside three scenarios ——— */
+function Market() {
+  const clusters = [
+    { x: 118, y: 150, r: 46, dots: [[-20, -8], [-6, 12], [8, -14], [20, 6], [0, -2], [-14, 22]] },
+    { x: 300, y: 118, r: 38, dots: [[-14, -6], [4, 10], [14, -10], [-2, -18], [18, 12]] },
+    { x: 150, y: 312, r: 40, dots: [[-16, 4], [0, -14], [12, 8], [-4, 16], [20, -8]] },
   ];
-  const gx = 520;
-  const gy = 190;
-  const gr = 68;
-  const arc = Math.PI * gr; // half circle
-  const bars = [22, 38, 30, 52, 44, 66, 58];
+  const lines = [
+    { d: "M 452 196 C 490 180, 540 130, 590 92", c: "#8FB0FF", o: 0.95 },
+    { d: "M 452 196 C 490 188, 540 166, 590 146", c: "#8FB0FF", o: 0.55 },
+    { d: "M 452 196 C 490 204, 540 210, 590 214", c: "#FFB454", o: 0.6 },
+  ];
+  const bars = [64, 46, 34, 22];
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="h-full w-full" aria-hidden>
-      <defs>
-        <linearGradient id="c-gauge" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stopColor="#5B8CFF" />
-          <stop offset="100%" stopColor="#8FD3FF" />
-        </linearGradient>
-      </defs>
       <g transform="translate(0 24)">
-      {cols.map((c, ci) => (
-        <g key={c.label}>
-          <Label x={c.x} y={64}>{c.label}</Label>
-          <rect x={c.x - 8} y={76} width="120" height="300" rx="14" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)" />
-          {Array.from({ length: c.cards }, (_, k) => (
-            <g key={k} className={ci === 1 && k === 0 ? "anim-float" : undefined}>
-              <rect
-                x={c.x}
-                y={88 + k * 70}
-                width="104"
-                height="58"
-                rx="10"
-                fill={ci === 2 ? "rgba(143,176,255,0.14)" : "#13161d"}
-                stroke={ci === 2 ? "rgba(143,176,255,0.6)" : "rgba(255,255,255,0.1)"}
-              />
-              <rect x={c.x + 12} y={102 + k * 70} width={58 - ((k * 13) % 20)} height="6" rx="3" fill="rgba(255,255,255,0.3)" />
-              <rect x={c.x + 12} y={116 + k * 70} width="40" height="5" rx="2.5" fill="rgba(255,255,255,0.12)" />
-              <circle cx={c.x + 88} cy={130 + k * 70} r="4" fill={ci === 2 ? "#8FB0FF" : "rgba(143,176,255,0.4)"} />
-            </g>
-          ))}
+        <Label x={40} y={40}>BUSINESS MAP</Label>
+        <rect x="40" y="54" width="360" height="326" rx="16" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.08)" />
+        {[120, 200, 280].map((y) => (
+          <path key={y} d={`M 40 ${y} C 140 ${y - 26}, 280 ${y + 30}, 400 ${y - 8}`} stroke="rgba(255,255,255,0.07)" strokeWidth="5" fill="none" />
+        ))}
+        {[150, 260].map((x) => (
+          <path key={x} d={`M ${x} 54 C ${x + 24} 160, ${x - 22} 270, ${x + 10} 380`} stroke="rgba(255,255,255,0.07)" strokeWidth="5" fill="none" />
+        ))}
+        {clusters.map((c, i) => (
+          <g key={i}>
+            <circle cx={c.x} cy={c.y} r={c.r} fill="rgba(143,176,255,0.1)" stroke="rgba(143,176,255,0.35)" />
+            {c.dots.map(([dx, dy], k) => (
+              <circle key={k} cx={c.x + dx} cy={c.y + dy} r="4" fill="#8FB0FF" />
+            ))}
+          </g>
+        ))}
+        {/* Coverage gap: nothing nearby, so a candidate site */}
+        <circle cx="308" cy="282" r="50" fill="rgba(255,180,84,0.06)" stroke="#FFB454" strokeOpacity="0.7" strokeDasharray="6 6" />
+        <g className="anim-float">
+          <path d="M308 292 c -12 -15 -14 -20 -14 -26 a 14 14 0 0 1 28 0 c 0 6 -2 11 -14 26 z" fill="#FFB454" />
+          <circle cx="308" cy="266" r="5" fill="#13161d" />
         </g>
-      ))}
-      <path d="M150 130 C 160 130, 160 130, 172 130" stroke="#8FB0FF" strokeOpacity="0.5" className="anim-dash" fill="none" />
-      <path d="M282 130 C 292 130, 292 130, 304 130" stroke="#8FB0FF" strokeOpacity="0.5" className="anim-dash" fill="none" />
+        <Label x={308} y={350} anchor="middle">GAP</Label>
 
-      {/* Resume score gauge (illustrative, no figures) */}
-      <path d={`M ${gx - gr} ${gy} A ${gr} ${gr} 0 0 1 ${gx + gr} ${gy}`} fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="12" strokeLinecap="round" />
-      <path
-        d={`M ${gx - gr} ${gy} A ${gr} ${gr} 0 0 1 ${gx + gr} ${gy}`}
-        fill="none"
-        stroke="url(#c-gauge)"
-        strokeWidth="12"
-        strokeLinecap="round"
-        strokeDasharray={`${arc * 0.78} ${arc}`}
-        className="anim-draw"
-        style={{ ["--len" as string]: arc * 0.78 }}
-      />
-      <Label x={gx} y={gy - 6} anchor="middle" fill="rgba(236,238,242,0.85)">RESUME</Label>
-      <Label x={gx} y={gy + 26} anchor="middle">ATS CHECK</Label>
-
-      {/* Activity bars */}
-      <Label x={gx - 70} y={262}>ACTIVITY</Label>
-      {bars.map((b, i) => (
-        <rect key={i} x={gx - 70 + i * 21} y={366 - b} width="13" height={b} rx="3" fill={i === bars.length - 2 ? "#8FB0FF" : "rgba(143,176,255,0.28)"} />
-      ))}
-      <line x1={gx - 74} y1="370" x2={gx + 80} y2="370" stroke="rgba(255,255,255,0.1)" />
-      <Label x={40} y={436}>{"APPLICATIONS  ·  RESUME AI  ·  ROADMAP"}</Label>
+        <Label x={452} y={72}>SCENARIOS</Label>
+        {lines.map((l, i) => (
+          <path key={i} d={l.d} stroke={l.c} strokeOpacity={l.o} strokeWidth="2.5" fill="none" strokeLinecap="round" />
+        ))}
+        <line x1="448" y1="228" x2="596" y2="228" stroke="rgba(255,255,255,0.12)" />
+        <Label x={452} y={272}>SENSITIVITY</Label>
+        {bars.map((b, i) => (
+          <g key={i}>
+            <rect x={522 - b} y={288 + i * 22} width={b} height="12" rx="3" fill="rgba(143,176,255,0.3)" />
+            <rect x="524" y={288 + i * 22} width={b * 0.9} height="12" rx="3" fill="#8FB0FF" />
+          </g>
+        ))}
+        <Label x={40} y={436}>{"MAP  ·  FEASIBILITY  ·  CITED REPORTS"}</Label>
       </g>
     </svg>
   );
@@ -459,7 +444,7 @@ function Session() {
 
 const map: Record<ProjectVisual, () => React.JSX.Element> = {
   bondly: Bondly,
-  career: Career,
+  market: Market,
   session: Session,
   route: Route,
   zolra: Zolra,

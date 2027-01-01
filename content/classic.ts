@@ -122,7 +122,7 @@ export const experience: Experience[] = [
   },
 ];
 
-export type ProjectVisual = "bondly" | "career" | "route" | "session" | "zolra" | "twin" | "diet";
+export type ProjectVisual = "bondly" | "market" | "route" | "session" | "zolra" | "twin" | "diet";
 
 export type Project = {
   id: string;
@@ -150,23 +150,22 @@ export const projects: Project[] = [
     visual: "bondly",
   },
   {
-    id: "careerflow",
-    name: "CareerFlow AI",
+    id: "marketmind",
+    name: "MarketMind",
     category: "Full-Stack AI",
     description:
-      "A full-stack platform to track internship and job applications and interviews, analyse resumes, and plan career goals from one dashboard.",
-    focus: ["Full-Stack", "Generative AI", "Analytics"],
+      "A market research and feasibility platform that maps businesses across Tamil Nadu and tests whether a proposed site makes sense.",
+    focus: ["Full-Stack", "Geospatial", "Analytics"],
     accent: "#8FB0FF",
-    visual: "career",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL (Neon)", "Prisma", "Gemini API", "Better Auth", "Vercel"],
+    visual: "market",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "FastAPI", "PostgreSQL", "PostGIS", "pgvector", "LangGraph", "Docker"],
     highlights: [
-      "Unified dashboard with analytics on application activity and progress.",
-      "AI resume analyser on the Gemini API that scores resumes, checks ATS compatibility and suggests fixes.",
-      "Career roadmap module for goals, skills and milestones.",
-      "Backend on Next.js API routes and Prisma with PostgreSQL; authentication with Better Auth; deployed on Vercel.",
+      "Search, filter and map 46,290 OpenStreetMap businesses, with clusters, coverage gaps and site comparison.",
+      "Feasibility model with three scenarios, cash flow, break-even and payback, calculated by code and never by a language model.",
+      "Document Q&A with cited answers, and reports exported to PDF, Excel and CSV.",
+      "Role-based access, an audit log, automated tests and CI on GitHub Actions.",
     ],
-    live: "https://careerflow-ai-alpha.vercel.app",
-    github: "https://github.com/shreya28/careerflow-ai",
+    github: "https://github.com/shreya28/marketmind",
   },
   {
     id: "smartroute",

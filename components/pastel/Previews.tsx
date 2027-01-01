@@ -9,8 +9,8 @@ export function ProjectPreview({ id }: { id: string }) {
   switch (id) {
     case "smartroute":
       return <RoutePreview />;
-    case "careerflow":
-      return <CareerPreview />;
+    case "marketmind":
+      return <MarketPreview />;
     case "bondly":
       return <BondlyPreview />;
     case "industrialtwin":
@@ -65,34 +65,38 @@ function RoutePreview() {
   );
 }
 
-function CareerPreview() {
+function MarketPreview() {
+  const shops = [
+    [62, 62], [78, 78], [92, 58], [74, 50], [104, 76],
+    [186, 48], [202, 62], [214, 44],
+    [70, 142], [88, 154], [100, 136], [82, 130],
+  ];
   return (
     <svg viewBox="0 0 400 200" className="h-full w-full" aria-hidden>
       <rect width="400" height="200" fill="#F3EEFF" />
-      <g className="float-a">
-        <rect x="50" y="26" width="150" height="160" rx="14" fill="#fff" stroke={INK} strokeOpacity="0.3" />
-        <circle cx="78" cy="56" r="12" fill="#E9DFFF" />
-        <rect x="98" y="48" width="80" height="7" rx="3.5" fill={INK} opacity="0.75" />
-        <rect x="98" y="60" width="54" height="6" rx="3" fill={INK} opacity="0.25" />
-        {[86, 102, 118, 134, 150].map((y, i) => (
-          <rect key={y} x="68" y={y} width={i % 2 ? 96 : 116} height="6" rx="3" fill={INK} opacity="0.15" />
-        ))}
-      </g>
-      <g transform="translate(290 80)">
-        <circle r="44" fill="#fff" stroke="#E2D8FA" strokeWidth="10" />
-        <circle r="44" fill="none" stroke="#8A6FD6" strokeWidth="10" strokeLinecap="round" pathLength={1} className="draw-path" transform="rotate(-90)" />
-        <text y="5" textAnchor="middle" fontSize="13" fontWeight="700" fill={INK} fontFamily="ui-sans-serif">
-          ATS
-        </text>
-      </g>
-      {["Keywords", "Format", "Impact"].map((t, i) => (
-        <g key={t} transform={`translate(236 ${148 + i * 0})`}>
-          <rect x={i * 52} y="0" width="48" height="22" rx="11" fill="#fff" stroke="#8A6FD6" strokeOpacity="0.4" />
-          <text x={i * 52 + 24} y="15" textAnchor="middle" fontSize="9.5" fontWeight="600" fill={INK} fontFamily="ui-sans-serif">
-            {t}
-          </text>
-        </g>
+      <rect x="28" y="26" width="222" height="150" rx="14" fill="#fff" stroke={INK} strokeOpacity="0.3" />
+      <path d="M28 104 C 90 88, 170 120, 250 98 M140 26 C 152 76, 128 126, 144 176" stroke="#E9DFFF" strokeWidth="7" fill="none" />
+      <circle cx="82" cy="65" r="34" fill="#9B7BE0" opacity="0.14" />
+      <circle cx="200" cy="52" r="24" fill="#9B7BE0" opacity="0.14" />
+      <circle cx="85" cy="141" r="28" fill="#9B7BE0" opacity="0.14" />
+      {shops.map(([x, y], i) => (
+        <circle key={i} cx={x} cy={y} r="4" fill="#9B7BE0" />
       ))}
+      <circle cx="196" cy="136" r="27" fill="#FFF3DC" stroke="#E0A33A" strokeWidth="1.5" strokeDasharray="5 4" />
+      <g className="float-a">
+        <path d="M196 148 c -9 -11 -10 -15 -10 -19 a 10 10 0 0 1 20 0 c 0 4 -1 8 -10 19 z" fill="#E0A33A" />
+        <circle cx="196" cy="129" r="3.5" fill="#fff" />
+      </g>
+      <rect x="268" y="26" width="106" height="150" rx="14" fill="#fff" stroke={INK} strokeOpacity="0.3" />
+      <path d="M282 92 C 304 86, 332 62, 360 46" stroke="#5FAE8B" strokeWidth="3" fill="none" strokeLinecap="round" />
+      <path d="M282 92 C 304 88, 332 80, 360 72" stroke="#9B7BE0" strokeWidth="3" fill="none" strokeLinecap="round" />
+      <path d="M282 92 C 304 94, 332 98, 360 100" stroke="#D9668F" strokeWidth="3" fill="none" strokeLinecap="round" />
+      {[34, 25, 16].map((w, i) => (
+        <rect key={i} x={321 - w} y={122 + i * 15} width={w * 2} height="8" rx="4" fill="#9B7BE0" opacity={0.75 - i * 0.2} />
+      ))}
+      <text x="28" y="18" fontSize="11" fontWeight="700" fill={INK} opacity="0.55" fontFamily="ui-sans-serif">
+        MAP · GAPS · FEASIBILITY
+      </text>
     </svg>
   );
 }
