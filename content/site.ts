@@ -453,6 +453,7 @@ export const certifications: Certification[] = [
   { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", date: "Dec 2026" },
   { name: "Official Practice Exam: AWS Certified Solutions Architect – Associate (SAA-C03)", issuer: "AWS Training & Certification (practice exam)", date: "Dec 2026" },
   { name: "AWS Academy Graduate — Data Engineering", issuer: "Amazon Web Services", date: "Dec 2026", href: "https://www.credly.com/badges/00ade381-122f-4b57-be8b-3e694664f34f" },
+  { name: "AWS Academy Graduate — Cloud Foundations", issuer: "Amazon Web Services", date: "Dec 2026", href: "https://www.credly.com/badges/e85ff922-e899-4aae-a228-07490732db49" },
   {
     name: "AWS Academy Graduate — Generative AI Foundations",
     issuer: "Amazon Web Services",
