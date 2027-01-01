@@ -148,16 +148,6 @@ export const experience: Experience[] = [
     technologies: ["Machine Learning", "Feature engineering", "Model evaluation"],
   },
   {
-    organization: "MyDearDaddy.com",
-    role: "Software Engineer Intern",
-    period: "Nov 2026",
-    contributions: [
-      "Built reusable UI automation scripts from validated test scenarios to support regression testing of AI-powered products.",
-      "Used AI-assisted tools to generate test cases and find coverage gaps; reported defects with reproducible steps and verified fixes.",
-    ],
-    technologies: ["UI automation", "Regression testing", "AI-assisted QA"],
-  },
-  {
     organization: "BSERC",
     role: "Def-Space AI Tech Intern (Generative AI)",
     period: "2026",
