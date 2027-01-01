@@ -88,6 +88,18 @@ export const experience: Experience[] = [
     technologies: ["LLMs", "RAG", "Tool calling", "Evaluations"],
   },
   {
+    organization: "SWOT Management Strategy",
+    role: "Software Engineering Intern (AI & Data)",
+    period: "Dec 2026 — Jan 2027",
+    type: "Hybrid",
+    contributions: [
+      "Developed MarketMind Intelligence, a market research and feasibility platform that searches and maps 46,290 businesses across Tamil Nadu.",
+      "Built REST APIs on PostgreSQL with PostGIS and pgvector, SQL data pipelines and data-quality checks.",
+      "Integrated AI agents and cited document Q&A, with role-based access, 199 automated tests and CI/CD.",
+    ],
+    technologies: ["React", "TypeScript", "Next.js", "Python", "FastAPI", "PostgreSQL", "LangGraph", "Docker"],
+  },
+  {
     organization: "TalenciaGlobal",
     role: "Agentic AI and Data Engineering Intern",
     period: "Dec 2026 — Jan 2027",
@@ -184,10 +196,10 @@ export const projects: Project[] = [
   },
   {
     id: "marketmind",
-    name: "MarketMind",
+    name: "MarketMind Intelligence",
     category: "Full-Stack AI",
     description:
-      "A market research and feasibility platform that maps businesses across Tamil Nadu and tests whether a proposed site makes sense.",
+      "A market research and feasibility platform that maps businesses across Tamil Nadu and tests whether a proposed site makes sense. Built during the SWOT Management Strategy internship.",
     focus: ["Full-Stack", "Geospatial", "Analytics"],
     accent: "#8FB0FF",
     visual: "market",

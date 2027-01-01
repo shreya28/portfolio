@@ -7,7 +7,7 @@ import type { Mood } from "@/components/pastel/Bunny";
 
 export const pastel = {
   greeting: "Hey, I'm Shreya!",
-  tagline: "9 internships in, building AI that actually ships.",
+  tagline: "10 internships in, building AI that actually ships.",
   description:
     "Computer Science undergraduate exploring AI, intelligent systems, full-stack engineering and the exciting intersection of technology and creativity.",
   roles: ["AI/ML Enthusiast", "Software Developer", "Full-Stack Engineer", "Researcher"],
@@ -131,7 +131,7 @@ export const guideLines: Record<string, MochiLine[]> = {
   home: [
     { text: "Hiii! I'm Mochi. If you're a recruiter, you're in the right place. If you're not, also the right place. ♡", mood: "excited" },
     { text: "Oh! A visitor! Quick, everyone act natural. *hides carrot* *straightens résumé*", mood: "surprised" },
-    { text: "Welcome! Short version: 9.88 CGPA, 9 internships, ships AI. Long version: keep scrolling. ♡", mood: "excited" },
+    { text: "Welcome! Short version: 9.88 CGPA, 10 internships, ships AI. Long version: keep scrolling. ♡", mood: "excited" },
   ],
   about: [
     { text: "9.88 out of 10. I'd round it up for her, but she'd say that's not how numbers work. She's right. Annoyingly.", mood: "laughing" },
@@ -139,7 +139,7 @@ export const guideLines: Record<string, MochiLine[]> = {
     { text: "Top grades AND real-world work? She didn't pick one. Overachiever behaviour. I respect it.", mood: "excited" },
   ],
   experience: [
-    { text: "9 internships and a founding-team role. Her calendar has more stand-ups than I have carrots.", mood: "excited" },
+    { text: "10 internships and a founding-team role. Her calendar has more stand-ups than I have carrots.", mood: "excited" },
     { text: "AI at StudAI One, Google Gemini ambassador, full-stack at Genospark… she doesn't do 'one lane'.", mood: "excited" },
     { text: "Every title here is straight from her résumé. No fluff. The fluff is all me. ♡", mood: "laughing" },
   ],
@@ -210,7 +210,7 @@ export const reactions = {
     { text: "Is it snack time? It feels like snack time. 🥕", mood: "thinking" },
     { text: "I asked for a raise. She gave me a CSS animation and a better prompt. Fair, honestly.", mood: "laughing" },
     { text: "Busy recruiter? Ask me for the 30-second summary. I'm great at short. Look at me.", mood: "happy" },
-    { text: "9 internships before graduating. I've had 0. I'm not jealous. *is a little jealous*", mood: "laughing" },
+    { text: "10 internships before graduating. I've had 0. I'm not jealous. *is a little jealous*", mood: "laughing" },
     { text: "*stretches ears* Ready for questions. About her projects, her stack, anything. ♡", mood: "happy" },
   ],
   hover: [
@@ -284,6 +284,6 @@ export const projectOverrides: Record<string, { description?: string }> = {
     description: "Reinforcement learning and generative path optimisation for autonomous navigation systems.",
   },
   marketmind: {
-    description: "A market research platform that maps businesses across Tamil Nadu and tests whether a new site makes sense.",
+    description: "A market research platform that maps businesses across Tamil Nadu and tests whether a new site makes sense. Built during my SWOT Management Strategy internship.",
   },
 };
