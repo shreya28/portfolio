@@ -123,7 +123,7 @@ export const experience: Experience[] = [
   {
     organization: "Genospark",
     role: "Full-Stack Developer Intern",
-    period: "Aug 2026 — Nov 2026",
+    period: "Aug 2026 — Dec 2026",
     contributions: [
       "Developed Next.js frontend features, integrated backend APIs, and implemented database connectivity and authentication.",
       "Feature development, debugging and unit testing following an MVC-based architecture with Prisma.",
