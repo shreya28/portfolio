@@ -139,7 +139,7 @@ export const experience: Experience[] = [
   {
     organization: "EduSkills",
     role: "AWS Data Engineering Intern",
-    period: "Nov 2026 — Jan 2027",
+    period: "Nov 2026 — Dec 2026",
     contributions: [
       "Explored AWS data services (S3, Glue, Athena, Redshift, Kinesis), ETL pipelines and big data tools.",
       "Studied analytics and machine learning services, workflow automation with Step Functions, and CI/CD concepts.",
@@ -172,7 +172,7 @@ export const experience: Experience[] = [
   {
     organization: "NeuraMorphix Technologies",
     role: "Founding Team Member (AI/ML)",
-    period: "Nov 2026 — Jan 2027",
+    period: "Nov 2026 — Dec 2026",
     type: "On-site · Chennai",
     contributions: [
       "Helped build and test AI/ML models for a privacy-first, non-diagnostic health AI platform that matches biological profiles.",
@@ -452,6 +452,7 @@ export const certifications: Certification[] = [
   // AWS first, then the rest newest first.
   { name: "AWS Certified Cloud Practitioner", issuer: "Amazon Web Services", date: "Dec 2026" },
   { name: "Official Practice Exam: AWS Certified Solutions Architect – Associate (SAA-C03)", issuer: "AWS Training & Certification (practice exam)", date: "Dec 2026" },
+  { name: "Official Practice Exam: AWS Certified AI Practitioner (AIF-C01)", issuer: "AWS Training & Certification (practice exam)", date: "Nov 2026" },
   { name: "AWS Academy Graduate — Data Engineering", issuer: "Amazon Web Services", date: "Dec 2026", href: "https://www.credly.com/badges/00ade381-122f-4b57-be8b-3e694664f34f" },
   { name: "AWS Academy Graduate — Cloud Foundations", issuer: "Amazon Web Services", date: "Dec 2026", href: "https://www.credly.com/badges/e85ff922-e899-4aae-a228-07490732db49" },
   {
