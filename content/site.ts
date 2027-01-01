@@ -51,7 +51,7 @@ export const education = {
   cgpa: "9.88",
   cgpaScale: "10",
   schooling: [
-    { level: "CBSE Class XII", school: "Hope Hall Foundation School, New Delhi", score: "91.2%" },
+    { level: "CBSE Class XII", school: "Hope Hall Foundation School, New Delhi", score: "90.2%" },
     { level: "CBSE Class X", school: "Delhi Public School, R.K. Puram, New Delhi", score: "95.4%" },
   ],
   spokenLanguages: ["English", "Tamil", "Hindi", "French", "Japanese", "Korean", "Sanskrit"],
