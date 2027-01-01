@@ -90,7 +90,7 @@ export const experience: Experience[] = [
   {
     organization: "TalenciaGlobal",
     role: "Agentic AI and Data Engineering Intern",
-    period: "Dec 2026 — Mar 2027",
+    period: "Dec 2026 — Jan 2027",
     contributions: [
       "Developed Talentra, an AI recruitment platform with role-specific dashboards, REST APIs and PostgreSQL schemas.",
       "Implemented resume parsing, skill extraction, explainable job matching and document Q&A with citations.",
@@ -101,7 +101,7 @@ export const experience: Experience[] = [
   {
     organization: "RAD Technologies",
     role: "Software Developer Intern",
-    period: "Dec 2026 — Mar 2027",
+    period: "Dec 2026 — Jan 2027",
     type: "Remote",
     contributions: [
       "Developed NEURON, an AI-assisted NEET preparation platform with question banks, adaptive practice, mock exams and analytics.",
